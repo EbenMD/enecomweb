@@ -35,3 +35,10 @@ This is a front-end static website. It does not contain a server, student databa
 
 
 Favicon update: The browser tab favicon now uses the supplied ENEcom logo. Existing header/footer logo assets and website content were left unchanged.
+
+
+## Portfolio update
+- Added a responsive portfolio section to the homepage featuring Enecom POS, Church Management System, Savings & Loans Management, Guest House Management, Enecom Official Website and Enecom Mobile App.
+- Added portfolio navigation shortcuts across the site.
+- Project preview graphics are CSS illustrations/placeholders, not screenshots of the actual products. Replace them with verified product screenshots when available.
+- The official website and mobile app cards link to their supplied live URLs. Other project enquiries open WhatsApp.
